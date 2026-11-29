@@ -8,14 +8,14 @@ English | [简体中文](./README.md)
 
 | File | Description |
 | --- | --- |
-| [answerlock_v0.6.1_mobile.apk](./answerlock_v0.6.1_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.8 MB) |
-| [answerlock_v0.6.1_tv.apk](./answerlock_v0.6.1_tv.apk) | Android TV build (all ABIs, ~24.8 MB) |
-| [答题解锁_v0.6.1_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.1_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
+| [answerlock_v0.6.3_mobile.apk](./answerlock_v0.6.3_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.9 MB) |
+| [answerlock_v0.6.3_tv.apk](./answerlock_v0.6.3_tv.apk) | Android TV build (all ABIs, ~24.9 MB) |
+| [答题解锁_v0.6.3_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.3_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
 | [答题锁_家长版产品说明.html](./答题锁_家长版产品说明.html) | One-page product intro for parents (Chinese, easy to read and share) |
 
-- Current version: **v0.6.1** (2026-11-28: typing books split into 16 per-grade books — grade 1-6, junior 1-3, senior 1-3, college 1-4 — each with IPA for every word; new "continue quizzing" reward: answer 3 more questions to get +3 extra minutes; fixed v0.6.0's invisible white-on-white chip text on the study content page; darker overview header and more legible gray hint text. ⚠️ v0.6.0 was withdrawn because of that text bug — use v0.6.1)
-- Phone SHA256: `F855C45BAC29AB3AB65C013BABA77A0F137C2DB49D87F6918AF72A3BFE083C60`
-- TV SHA256: `4341E52C9D5CE32E04BAD25B3DC6C9CE9CDCCCDB57323B5DE8479EB2284AE035`
+- Current version: **v0.6.3** (2026-11-29: new "earn minutes by quizzing" — after unlocking, each extra correct answer adds 1 more minute of play time, shown live on the quiz page (fixes the old fixed +3-minute bonus that never accumulated); fixed "no questions" when only the Safety subject was selected for adult / senior-citizen / college grades (all 2756 safety questions now merged into every grade pool); added a "fallback interception" safeguard plus red/yellow banners on the parent home for the rare HarmonyOS accessibility stall; upgraded PIN storage to salted hashing and hardened against clock tampering)
+- Phone SHA256: `E60733A6B31E11635244F8FB2CFE6A6EF8CB22D0E6A6B656E66BE47F0E476F60`
+- TV SHA256: `261E8B1AC35EDA1E1528978B5323D5D22A94EC7981DECD5D9C0E55C05E5CAFB8`
 - ⚠️ **Signing note**: v0.3.65+ is signed with the official key. When upgrading from v0.3.63/0.3.64, please uninstall the old version first (uninstalling clears local answers and settings); v0.3.65 and later upgrade over the top as usual.
 
 ## Quick start
@@ -28,8 +28,9 @@ Note: the app interface and manual are currently Chinese-only; the steps above c
 
 ## Highlights
 
+- **Earn minutes by quizzing, more answers more time (v0.6.3)** — after unlocking, tap "1 more question = 1 more minute" to keep quizzing in place: every extra correct answer adds 1 more minute (wrong answers don't count), shown live at the top of the quiz page; finish anytime and play exactly what was earned (TV: "1 more question = 1 more viewing minute")
+- **Fallback interception & guard alerts (v0.6.3)** — when HarmonyOS occasionally pauses accessibility events and interception goes blind, the app detects it and starts a UsageStats-based fallback; the parent home adds a fifth guard item "Interception Fallback (Usage Access)" with per-brand setup guidance, a tappable yellow banner and a red alert when interception is stalled
 - **English typing practice (v0.5.0 / v0.6.1, phone / tablet)** — card-based word typing: each level has 8 words, shown briefly (3 s by default, adjustable 1.5/3/5/8 s) then hidden, and the child types them on the built-in on-screen keyboard with per-letter validation (correct letters turn green, mistakes flash red); includes “listen” and “peek” helpers. Pass to earn stars, retry wrong words immediately afterwards; first 2+ star pass of a level each day grants 5 extra minutes of unlocked time. Since v0.6.1 there is one book per grade (16 books, every word with IPA), grouped by stage with the current grade pinned on top
-- **Continue-quizzing reward (v0.6.1)** — after unlocking, the child may tap "I want to keep going: 3 more questions, +3 minutes"; answering 3 more correctly adds 3 extra minutes on top of the parent-set time (still counted against the daily limit)
 - **College grades & CET-4/6 banks (v0.5.0)** — pick freshman to senior; subjects are English / Safety, with a 300-question CET English bank per grade (freshman selections never draw senior questions)
 - **Answer to unlock** — answer the required number of questions to earn a play session; wrong answers add extra questions (configurable 0–5) and go to a mistake notebook for review
 - **Safety Classroom (v0.4.0, free)** — the safety bank spans 5 stages (primary / junior / senior / adult / senior citizens) with **2756 questions** (284 sensitive-content questions removed as of v0.4.4), all free: blended into kids' quizzes (~1 in 5), a dedicated "Safety" difficulty card, and a family self-test that never consumes the child's quota; content written from public safety materials by the Ministry of Public Security and related authorities
