@@ -8,14 +8,14 @@ English | [简体中文](./README.md)
 
 | File | Description |
 | --- | --- |
-| [answerlock_v0.6.4_mobile.apk](./answerlock_v0.6.4_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.9 MB) |
-| [answerlock_v0.6.4_tv.apk](./answerlock_v0.6.4_tv.apk) | Android TV build (all ABIs, ~24.9 MB) |
+| [answerlock_v0.6.4_mobile.apk](./answerlock_v0.6.4_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.1 MB) |
+| [answerlock_v0.6.4_tv.apk](./answerlock_v0.6.4_tv.apk) | Android TV build (all ABIs, ~24.1 MB) |
 | [答题解锁_v0.6.4_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.4_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
 | [答题锁_家长版产品说明.html](./答题锁_家长版产品说明.html) | One-page product intro for parents (Chinese, easy to read and share) |
 
-- Current version: **v0.6.4** (2026-11-29: the study-content page now shows the drawable question count per subject (e.g. "数学 · 128题", counted under the current difficulty and matching the actual quiz pool); the lock-screen hint about wrong-answer penalty now follows the parent's real setting; the waiting page shows the actual playable minutes including earned bonuses; the rules page explains that earned minutes also count toward the daily cap. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fix for adult/senior/college grades, fallback interception + red/yellow banners, hardened PIN storage and clock tampering protection)
-- Phone SHA256: `EC90FAF3800AA7C4F49A92B8C65CB2123C505D75B42B08B5EC5D7D5985443918`
-- TV SHA256: `D5A42B2B5FD180438534EA54353CE1EEAFAC2C862EDDC8A92971A2358606564F`
+- Current version: **v0.6.4** (2026-11-30 rework rebuild: fixed instant crash on launch for older Android 5/6 TVs such as Xiaomi (affected 0.6.3/0.6.4 first builds); TV PIN keypad now adapts to every TV model — arrow keys highlight cell by cell without skipping, remote number keys work directly, and the bottom row is no longer clipped on small screens; fixed the permission guide that could not be opened; parent-side rule/study-content/blocked-apps/safety-classroom pages now all "save & return" — pressing back saves automatically; the final-question unlock page is simplified. 2026-11-29 first build: per-subject drawable question counts, wrong-answer penalty hint follows the parent's real setting, waiting page shows actual playable minutes, rules page explains earned minutes count toward the daily cap. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fix for adult/senior/college grades, fallback interception + red/yellow banners, hardened PIN storage and clock tampering protection)
+- Phone SHA256: `B2E4BADD0866893FCAFD9D971B7A888814BF02A74617171A822B74C0C8946100`
+- TV SHA256: `88753DED304A6BA9521A5AC89A3AE72B2D7A55BC3EABCFFE23C3EB1226D9F8C7`
 - ⚠️ **Signing note**: v0.3.65+ is signed with the official key. When upgrading from v0.3.63/0.3.64, please uninstall the old version first (uninstalling clears local answers and settings); v0.3.65 and later upgrade over the top as usual.
 
 ## Quick start
@@ -28,6 +28,8 @@ Note: the app interface and manual are currently Chinese-only; the steps above c
 
 ## Highlights
 
+- **Old-TV crash fix & universal keypad (v0.6.4 rework)** — the instant crash on Android 5/6 TVs such as Xiaomi is fixed; the TV PIN keypad now uses page-managed focus indexing independent of screen size, scaling or model — arrow keys highlight cell by cell without skipping, remote number keys type directly
+- **Parent-side "save & return" (v0.6.4 rework)** — rules / study content / blocked apps / safety classroom all save to disk automatically when pressing back; on write failure the page stays with a retry hint instead of silently dropping changes
 - **Per-subject question counts (v0.6.4)** — the study-content page shows the drawable question count on each subject chip (counted under the current difficulty, same pool as actual quizzing), making subject mix-and-match obvious at a glance
 - **Earn minutes by quizzing, more answers more time (v0.6.3)** — after unlocking, tap "1 more question = 1 more minute" to keep quizzing in place: every extra correct answer adds 1 more minute (wrong answers don't count), shown live at the top of the quiz page; finish anytime and play exactly what was earned (TV: "1 more question = 1 more viewing minute")
 - **Fallback interception & guard alerts (v0.6.3)** — when HarmonyOS occasionally pauses accessibility events and interception goes blind, the app detects it and starts a UsageStats-based fallback; the parent home adds a fifth guard item "Interception Fallback (Usage Access)" with per-brand setup guidance, a tappable yellow banner and a red alert when interception is stalled
