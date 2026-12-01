@@ -8,14 +8,14 @@ English | [简体中文](./README.md)
 
 | File | Description |
 | --- | --- |
-| [answerlock_v0.6.5_mobile.apk](./answerlock_v0.6.5_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.1 MB) |
-| [answerlock_v0.6.5_tv.apk](./answerlock_v0.6.5_tv.apk) | Android TV build (all ABIs, ~24.1 MB) |
-| [答题解锁_v0.6.5_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.5_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
+| [answerlock_v0.6.6_mobile.apk](./answerlock_v0.6.6_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.1 MB) |
+| [answerlock_v0.6.6_tv.apk](./answerlock_v0.6.6_tv.apk) | Android TV build (all ABIs, ~24.1 MB) |
+| [答题解锁_v0.6.6_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.6_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
 | [答题锁_家长版产品说明.html](./答题锁_家长版产品说明.html) | One-page product intro for parents (Chinese, easy to read and share) |
 
-- Current version: **v0.6.5** (2026-12-01, key changes across rounds: parent home consolidation — "Rules & Theme" merged into one card (summary rows plus theme/font switching together), custom questions folded into the "Records & Custom Wrong-Questions" sheet (4 entries), "Change Password" moved inside the "Blocked Apps" card, duplicate bottom buttons removed; rules page clarifies overnight rest windows (end earlier than start = crosses into next day) and warns when a directly-typed value is clamped; rest-time lock screen shows a visible "Parent Login" button (previously required tapping the title 5 times); home rules summary adds the wrong-answer-penalty row; "custom uploaded questions" renamed "custom questions" — data stays on device; forgot-PIN security question has brute-force protection (5 wrong tries then a 60s wait); fixed TV change-PIN / security-question / forgot-PIN-reset pages with unresponsive remote keys; custom-questions page reloads saved questions; quiz-page dead-end exit, wrong answers after unlocking no longer revoke minutes; old-TV crash fix, universal TV keypad, permission-guide fix, parent-side "save & return"; guide dialog waits 6 seconds. 2026-11-29 first build: per-subject question counts, actual playable minutes. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fixes, fallback interception, hardened PIN storage)
-- Phone SHA256: `82909532F512C0E941229E6AF4EB68578F5058DF92EA1A6687F85E0B7ECE76A6`
-- TV SHA256: `D1FDBDAFCFB7721BE65266F80FA6E31C4BD2C1E29BD67F4D4317394FA503400F`
+- Current version: **v0.6.6** (2026-12-01, key changes across rounds: the custom-questions page is renamed "自定义错题 / Custom Wrong-Questions" to match its home-sheet entry, with no "upload" wording left — data stays on device; parent home animation initialization hardened. v0.6.5: parent home consolidation — "Rules & Theme" merged into one card (summary rows plus theme/font switching together), custom questions folded into the "Records & Custom Wrong-Questions" sheet (4 entries), "Change Password" moved inside the "Blocked Apps" card, duplicate bottom buttons removed; rules page clarifies overnight rest windows (end earlier than start = crosses into next day) and warns when a directly-typed value is clamped; rest-time lock screen shows a visible "Parent Login" button; home rules summary adds the wrong-answer-penalty row; forgot-PIN security question has brute-force protection (5 wrong tries then a 60s wait); fixed TV change-PIN / security-question / forgot-PIN-reset pages with unresponsive remote keys; custom-questions page reloads saved questions; quiz-page dead-end exit, wrong answers after unlocking no longer revoke minutes; old-TV crash fix, universal TV keypad, permission-guide fix, parent-side "save & return"; guide dialog waits 6 seconds. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fixes, fallback interception, hardened PIN storage)
+- Phone SHA256: `6F468311EFAFF20855D2AD4219EE9C928653DDA3B72DA818D7ACC3558FD8877C`
+- TV SHA256: `81DDAE3DC4918538757B6188BAAFD20A6DDF8429B8445BEB30AA95A94795C125`
 - ⚠️ **Signing note**: v0.3.65+ is signed with the official key. When upgrading from v0.3.63/0.3.64, please uninstall the old version first (uninstalling clears local answers and settings); v0.3.65 and later upgrade over the top as usual.
 
 ## Quick start
@@ -28,6 +28,7 @@ Note: the app interface and manual are currently Chinese-only; the steps above c
 
 ## Highlights
 
+- **Custom wrong-questions page name unified (v0.6.6)** — the custom-questions page is renamed "自定义错题" to match its home-sheet entry; no "upload" wording remains — question data stays on device; parent home animation initialization hardened for extra stability
 - **Old-TV crash fix & universal keypad (v0.6.4 rework)** — the instant crash on Android 5/6 TVs such as Xiaomi is fixed; all four PIN keypads (setup, change PIN, security question, forgot-PIN reset) use page-managed focus indexing independent of screen size, scaling or model — arrow keys highlight cell by cell without skipping, remote number keys type directly
 - **Parent-side "save & return" (v0.6.4 rework)** — rules / study content / blocked apps / safety classroom all save to disk automatically when pressing back; on write failure the page stays with a retry hint instead of silently dropping changes
 - **Per-subject question counts (v0.6.4)** — the study-content page shows the drawable question count on each subject chip (counted under the current difficulty, same pool as actual quizzing), making subject mix-and-match obvious at a glance
