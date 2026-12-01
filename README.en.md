@@ -8,14 +8,14 @@ English | [简体中文](./README.md)
 
 | File | Description |
 | --- | --- |
-| [answerlock_v0.6.4_mobile.apk](./answerlock_v0.6.4_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.1 MB) |
-| [answerlock_v0.6.4_tv.apk](./answerlock_v0.6.4_tv.apk) | Android TV build (all ABIs, ~24.1 MB) |
-| [答题解锁_v0.6.4_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.4_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
+| [answerlock_v0.6.5_mobile.apk](./answerlock_v0.6.5_mobile.apk) | Phone / tablet build (Android, arm64 + v7a + x86_64, ~24.1 MB) |
+| [answerlock_v0.6.5_tv.apk](./answerlock_v0.6.5_tv.apk) | Android TV build (all ABIs, ~24.1 MB) |
+| [答题解锁_v0.6.5_使用说明书.html](https://github.com/yuanduo2015/answerlock/blob/master/答题解锁_v0.6.5_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF; use this GitHub link if Gitee blocks it) |
 | [答题锁_家长版产品说明.html](./答题锁_家长版产品说明.html) | One-page product intro for parents (Chinese, easy to read and share) |
 
-- Current version: **v0.6.4** (2026-11-30 rework rebuild, key changes across rounds: rules page clarifies overnight rest windows (end earlier than start = crosses into next day) and warns when a directly-typed value is clamped; rest-time lock screen shows a visible "Parent Login" button (previously required tapping the title 5 times); home rules summary adds the wrong-answer-penalty row; "custom uploaded questions" renamed "custom questions" — data stays on device; forgot-PIN security question has brute-force protection (5 wrong tries then a 60s wait); fixed TV change-PIN / security-question / forgot-PIN-reset pages with unresponsive remote keys; custom-questions page reloads saved questions; quiz-page dead-end exit, wrong answers after unlocking no longer revoke minutes; old-TV crash fix, universal TV keypad, permission-guide fix, parent-side "save & return"; guide dialog waits 6 seconds. 2026-11-29 first build: per-subject question counts, actual playable minutes. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fixes, fallback interception, hardened PIN storage)
-- Phone SHA256: `3A5EB4B9FC93E6835D34CB887A5CADF5232A81A8531E0C12CA73234FB801463E`
-- TV SHA256: `5F3ED007FF6C198F77F6FDEAFF0844271D5F976B0011A130847BB421724CCE77`
+- Current version: **v0.6.5** (2026-12-01, key changes across rounds: parent home consolidation — "Rules & Theme" merged into one card (summary rows plus theme/font switching together), custom questions folded into the "Records & Custom Wrong-Questions" sheet (4 entries), "Change Password" moved inside the "Blocked Apps" card, duplicate bottom buttons removed; rules page clarifies overnight rest windows (end earlier than start = crosses into next day) and warns when a directly-typed value is clamped; rest-time lock screen shows a visible "Parent Login" button (previously required tapping the title 5 times); home rules summary adds the wrong-answer-penalty row; "custom uploaded questions" renamed "custom questions" — data stays on device; forgot-PIN security question has brute-force protection (5 wrong tries then a 60s wait); fixed TV change-PIN / security-question / forgot-PIN-reset pages with unresponsive remote keys; custom-questions page reloads saved questions; quiz-page dead-end exit, wrong answers after unlocking no longer revoke minutes; old-TV crash fix, universal TV keypad, permission-guide fix, parent-side "save & return"; guide dialog waits 6 seconds. 2026-11-29 first build: per-subject question counts, actual playable minutes. Previous v0.6.3: earn-minutes-by-quizzing, safety-bank fixes, fallback interception, hardened PIN storage)
+- Phone SHA256: `82909532F512C0E941229E6AF4EB68578F5058DF92EA1A6687F85E0B7ECE76A6`
+- TV SHA256: `D1FDBDAFCFB7721BE65266F80FA6E31C4BD2C1E29BD67F4D4317394FA503400F`
 - ⚠️ **Signing note**: v0.3.65+ is signed with the official key. When upgrading from v0.3.63/0.3.64, please uninstall the old version first (uninstalling clears local answers and settings); v0.3.65 and later upgrade over the top as usual.
 
 ## Quick start
