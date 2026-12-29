@@ -5,7 +5,7 @@ github 慢的话，有三个备用站
 
 官网（三端按设备选择）：https://www.dati365.cn
 
-本仓库：https://gitee.com/yuanduo2015/answerlock
+Gitee 仓库：https://gitee.com/yuanduo2015/answerlock
 
 GitHub 镜像：https://github.com/yuanduo2015/answerlock
 
