@@ -3,7 +3,7 @@ github 慢的话，有三个备用站
 
 官网（推荐，三端按设备选择）：https://www.dati365.cn
 
-蒲公英三端：https://www.pgyer.com/dtjsjzd-android （家长版） · https://www.pgyer.com/datisuo-android （孩子手机版） · https://www.pgyer.com/dtjshzdds （电视版）
+蒲公英三端：https://www.pgyer.com/datisuo-android （孩子手机版） · https://www.pgyer.com/dtjshzdds （电视版） · https://www.pgyer.com/dtjsjzd-android （家长版）
 
 本仓库：https://gitee.com/yuanduo2015/answerlock
 
