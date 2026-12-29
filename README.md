@@ -1,9 +1,9 @@
 ## 下载地址
 github 慢的话，有三个备用站
 
-官网（推荐，三端按设备选择）：https://www.dati365.cn
+蒲公英三端（推荐，速度快）：https://www.pgyer.com/datisuo-android （手机答题端） · https://www.pgyer.com/dtjshzdds （电视答题端） · https://www.pgyer.com/dtjsjzd-android （家长端）
 
-蒲公英三端：https://www.pgyer.com/datisuo-android （手机答题端） · https://www.pgyer.com/dtjshzdds （电视答题端） · https://www.pgyer.com/dtjsjzd-android （家长端）
+官网（三端按设备选择）：https://www.dati365.cn
 
 本仓库：https://gitee.com/yuanduo2015/answerlock
 

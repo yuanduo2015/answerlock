@@ -6,9 +6,9 @@ English | [简体中文](./README.md)
 
 ## Download
 
-Official site (recommended, pick the build for each device): https://www.dati365.cn
+PGYer (recommended, fastest): https://www.pgyer.com/datisuo-android (phone quiz app) · https://www.pgyer.com/dtjshzdds (TV quiz app) · https://www.pgyer.com/dtjsjzd-android (parent app)
 
-PGYer mirrors: https://www.pgyer.com/datisuo-android (phone quiz app) · https://www.pgyer.com/dtjshzdds (TV quiz app) · https://www.pgyer.com/dtjsjzd-android (parent app)
+Official site (pick the build for each device): https://www.dati365.cn
 
 | File | Description |
 | --- | --- |
