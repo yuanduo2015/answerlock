@@ -12,11 +12,11 @@ PGYer mirrors: https://www.pgyer.com/datisuo-android (phone quiz app) · https:/
 
 | File | Description |
 | --- | --- |
-| [答题解锁_v0.8.29_使用说明书.html](./答题解锁_v0.8.29_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF) |
+| [答题解锁_v0.8.30_使用说明书.html](./答题解锁_v0.8.30_使用说明书.html) | Full user manual (Chinese, opens offline, printable to PDF) |
 | [答题锁_家长版产品说明.html](./答题锁_家长版产品说明.html) | One-page product intro for parents (Chinese, easy to read and share) |
 | [privacy.html](./privacy.html) | Privacy policy (Chinese) |
 
-- Current version: **v0.8.29** (2026-12-29)
+- Current version: **v0.8.30** (2026-12-29)
 - APKs are served from the official site (https://www.dati365.cn) — binary files are no longer committed to this repo.
 - Three-app architecture: **Parent app** (on the parent's phone — register with a phone number, manage everything remotely), **Child app** (phone/tablet — quiz-to-unlock and app blocking), **TV app** (full remote-control support).
 
@@ -29,6 +29,7 @@ PGYer mirrors: https://www.pgyer.com/datisuo-android (phone quiz app) · https:/
 ## Key features
 
 - **Remote "quiz now" (v0.8.29)**: one tap on your phone locks the child device into a quiz immediately — even mid-game. Commands expire after 1 minute.
+- **More reliable remote commands (v0.8.30)**: commands are ignored during sleep lock / rest periods, rules re-sync right after rebinding a member, and a command is only acknowledged once it actually runs.
 - **Three-app architecture (v0.8.0)**: remote parent management + child quiz-unlock + TV support; per-member rule isolation for multiple kids.
 - **Cloud sync (v0.8.x)**: rules pushed to the cloud, child devices poll every 15 seconds; HTTPS everywhere. Blocking and quizzing keep working offline.
 - **Cloud entitlement pool (v0.8.x)**: pro time is tied to the parent account — log in on a new phone and it carries over; invitation rewards stack on top, never overwrite.
