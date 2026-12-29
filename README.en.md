@@ -8,7 +8,7 @@ English | [简体中文](./README.md)
 
 Official site (recommended, pick the build for each device): https://www.dati365.cn
 
-PGYer mirrors: https://www.pgyer.com/datisuo-android (child phone) · https://www.pgyer.com/dtjshzdds (TV) · https://www.pgyer.com/dtjsjzd-android (parent app)
+PGYer mirrors: https://www.pgyer.com/datisuo-android (phone quiz app) · https://www.pgyer.com/dtjshzdds (TV quiz app) · https://www.pgyer.com/dtjsjzd-android (parent app)
 
 | File | Description |
 | --- | --- |
