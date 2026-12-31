@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>答题解锁 v0.8.30 使用说明书</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f7f6;color:#28352f;line-height:1.9;padding:32px 14px}
+.page{max-width:860px;margin:0 auto;background:#fff;border-radius:18px;padding:44px 40px;box-shadow:0 2px 14px rgba(0,0,0,.05)}
+h1{font-size:26px;color:#0f5d52;text-align:center;margin-bottom:6px}
+.sub{ text-align:center;color:#8aa19a;font-size:13px;margin-bottom:30px}
+h2{font-size:20px;color:#0f5d52;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #d9ece6}
+h3{font-size:16px;color:#1d7a6b;margin:24px 0 10px}
+p{margin:10px 0;font-size:14.5px}
+li{font-size:14.5px;margin:6px 0 6px 22px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+th,td{border:1px solid #d9e7e2;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#eef8f4;color:#0f5d52;font-weight:700}
+.tip{background:#fff8e8;border-left:4px solid #f2c14e;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:13.5px}
+.ok{background:#eef9f4;border-left:4px solid #48b08a;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:13.5px}
+.warn{background:#fdf0ef;border-left:4px solid #e07866;border-radius:8px;padding:12px 16px;margin:14px 0;font-size:13.5px}
+.step{display:flex;gap:14px;margin:16px 0;align-items:flex-start}
+.step .no{flex:none;width:30px;height:30px;border-radius:50%;background:#0f5d52;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px}
+.q{font-weight:700;color:#1d7a6b;margin-top:16px;font-size:14.5px}
+a{color:#0f5d52}
+code{background:#eef5f3;border-radius:5px;padding:1px 6px;font-size:13px}
+.foot{margin-top:40px;padding-top:16px;border-top:1px solid #dce8e4;text-align:center;color:#8aa19a;font-size:12px}
+@media print{body{background:#fff;padding:0}.page{box-shadow:none;border-radius:0;padding:20px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>答题解锁 · 使用说明书</h1>
+<div class="sub">v0.8.30（2026-12-29） · 官网 www.dati365.cn · 本页可离线打开，Ctrl+P 可导出 PDF</div>
+
+<div class="ok"><b>三句话认识答题解锁：</b>孩子想玩手机？先答对几道题，解锁一段快乐时光。家长手机装「家长端」远程定规则，孩子手机/电视装「答题端」答题解锁。不抢手机、不吵架，规则说了算。</div>
+
+<h2>一、认识答题解锁：三个 App 各管什么</h2>
+<p>答题解锁分两端：家长端装在<b>家长自己的手机</b>上，只做管理（定规则、看记录、远程发令），<b>不会拦截家长手机的任何应用</b>；答题端装在<b>孩子的手机 / 平板 / 智能电视</b>上，负责拦截娱乐应用和答题解锁。</p>
+<table>
+<tr><th>安装包</th><th>装在哪儿</th><th>干什么</th></tr>
+<tr><td>家长端</td><td>家长的安卓手机</td><td>手机号注册登录；添加家庭成员；设定答题规则；查看答题记录与错题本；远程「立即答题」</td></tr>
+<tr><td>手机答题端</td><td>孩子的安卓手机 / 平板</td><td>拦截娱乐应用、锁屏答题、解锁游玩；绑定家长端接收规则</td></tr>
+<tr><td>电视答题端</td><td>家里的智能电视 / 电视盒子</td><td>同手机答题端，遥控器全流程操作</td></tr>
+</table>
+<p>两端通过「家庭成员绑定」连接：家长端创建成员并生成绑定码，孩子设备输入绑定码后即受该成员的规则管控。支持<b>多个家庭成员</b>，每个孩子的年级、规则、拦截清单<b>独立隔离、互不影响</b>——大宝二宝各管各的。</p>
+
+<h2>二、下载与安装</h2>
+<h3>2.1 下载地址</h3>
+<table>
+<tr><th>渠道</th><th>地址</th><th>说明</th></tr>
+<tr><td>官网（推荐）</td><td><a href="https://www.dati365.cn">www.dati365.cn</a></td><td>按设备选择下载，始终是最新版</td></tr>
+<tr><td>蒲公英</td><td><a href="https://www.pgyer.com/datisuo-android">手机答题端</a> · <a href="https://www.pgyer.com/dtjshzdds">电视答题端</a> · <a href="https://www.pgyer.com/dtjsjzd-android">家长端</a></td><td>备用分发渠道</td></tr>
+</table>
+<h3>2.2 安装步骤（每台设备各装一次）</h3>
+<div class="step"><div class="no">1</div><div><b>下载 APK</b>：在目标设备浏览器打开官网，按设备类型选择对应的安装包下载。</div></div>
+<div class="step"><div class="no">2</div><div><b>点开安装</b>：下载完成后点开安装包 → 安装。若提示「未知来源 / 风险应用」，到系统设置里允许「安装未知来源应用」（华为：设置→安全→更多安全设置；小米：设置→应用设置→特殊权限；OPPO/vivo：设置→安全→安装未知应用）。</div></div>
+<div class="step"><div class="no">3</div><div><b>打开 App</b>：家长端进入注册登录流程；答题端进入权限引导流程。</div></div>
+<div class="tip">💡 苹果手机暂不支持。答题端支持所有安卓手机 / 平板（Android 6.0+）和智能电视。</div>
+
+<h2>三、快速上手：从装好到管起来</h2>
+<div class="step"><div class="no">1</div><div><b>家长端注册</b>：家长手机打开家长端，用手机号注册，设置登录密码，勾选《隐私政策》与《用户协议》。</div></div>
+<div class="step"><div class="no">2</div><div><b>添加家庭成员</b>：点「添加成员」，填孩子昵称、选年级——之后出题按这个年级走。多个孩子各建一个成员。</div></div>
+<div class="step"><div class="no">3</div><div><b>孩子设备装答题端</b>：孩子的手机 / 电视装好对应的答题端，按引导开启<b>四项系统权限</b>（无障碍、设备管理器、悬浮窗、电池优化）——权限没开齐不能开启孩子模式。</div></div>
+<div class="step"><div class="no">4</div><div><b>绑定</b>：家长端该成员处点「生成绑定码」，把码发到孩子设备；孩子设备打开 App，在「云端管控绑定」里扫码或输入绑定码，完成绑定。</div></div>
+<div class="step"><div class="no">5</div><div><b>定规则</b>：家长端设定「答对几题解锁多久」「拦截哪些娱乐应用」「每日时长上限」等。保存后云端下发，<b>孩子设备 15 秒内自动同步生效</b>，不用碰孩子的手机。</div></div>
+<div class="step"><div class="no">6</div><div><b>开始使用</b>：孩子打开被拦截的 App（如短视频、游戏），锁屏答题出现——答对设定题数，解锁约定的游玩时长。</div></div>
+<div class="tip">💡 家族长辈不装 App 也能临时管理：答题端本机有 6 位数字密码闸门（详见 5.4），但完整管理建议都用家长端。</div>
+
+<h2>四、家长端详解</h2>
+<h3>4.1 家庭成员管理</h3>
+<li>每个成员独立设置：年级、答题规则、拦截应用清单、每日时长——互不影响</li>
+<li>同名同角色的成员会被拦截（避免重复添加）；删除成员需要强确认</li>
+<li>成员卡上可查看该成员绑定的设备与最近答题情况</li>
+<h3>4.2 远程立即答题（v0.8.29 新功能，v0.8.30 加固）</h3>
+<p>孩子玩得停不下来、提醒不管用？在家长端成员卡点<b>「立即答题」</b>，孩子设备<b>立刻锁定进入答题页</b>——即使正在游戏或看视频中也会立即切题，不用你走过去抢手机。</p>
+<li>指令 <b>1 分钟内有效</b>，超时自动作废（防止孩子在设备离线时收到堆积的旧指令）</li>
+<li>成员还没有绑定设备时，会直接提示先完成绑定再远程发令</li>
+<li>成员卡上的小眼睛图标是<b>本机预览</b>：在家长自己的手机上试答一遍看看题目长什么样，不打扰孩子</li>
+<div class="warn">⚠️ 家长端自己手机的答题页不会被远程指令打扰——家长本机的浏览预览与管理操作始终优先。</div>
+<h3>4.3 规则同步</h3>
+<li>家长端改规则 → 云端下发 → 答题端每 15 秒轮询自动同步，全程 HTTPS 加密</li>
+<li>答题端断网时：拦截和答题照常在本机执行（规则离线可用），重新联网后自动同步最新规则</li>
+<h3>4.4 答题记录与错题本</h3>
+<li>家长端可查看每个成员的答题记录（答对 / 答错 / 解锁时长）</li>
+<li>错题自动进错题本，可反复练习；数据可导出备份</li>
+
+<h2>五、答题端详解</h2>
+<h3>5.1 答题解锁流程</h3>
+<p>孩子打开被拦截的娱乐 App → 锁屏答题页出现 → 按年级出题（语文 / 数学 / 英语 / 科学，都是课本内容）→ 答对设定题数（如 2 题）→ 解锁约定时长（如 20 分钟）→ 时间到温和提示，可先保存进度再退出，重新答题解锁下一轮。答错不惩罚、只加题，多答多得。</p>
+<div class="ok"><b>温和拦截：</b>解锁时长用完时，如果孩子正打到一半（游戏结算、视频自然结束），答题解锁会等这个自然断点出现再锁屏——不硬切、不制造对抗。</div>
+<h3>5.2 到时锁屏与防误删</h3>
+<li>倒计时期间，孩子无法进入系统设置去卸载 App（智能防拆）</li>
+<li>想卸载必须先解绑 / 关闭设备管理器权限，而这需要家长操作</li>
+<h3>5.3 防破解四道防线</h3>
+<table>
+<tr><th>防线</th><th>作用</th></tr>
+<tr><td>无障碍服务</td><td>核心拦截引擎：监测前台应用、到时锁屏</td></tr>
+<tr><td>设备管理器</td><td>防卸载：孩子无法直接删除 App</td></tr>
+<tr><td>悬浮窗权限</td><td>锁屏答题页稳定置顶，不受其他应用干扰</td></tr>
+<tr><td>电池优化白名单</td><td>防止系统杀后台导致拦截失效</td></tr>
+</table>
+<div class="warn">⚠️ 四项防线未开齐时，孩子模式无法开启——这是设计要求，不是故障。华为 / 鸿蒙机型偶发自动关闭无障碍，App 会检测并提示重新开启（部分机型以「使用情况访问」兜底拦截）。改系统时间无效：内置可信时钟防回拨。</div>
+<h3>5.4 本机密码闸门（6 位 PIN）</h3>
+<p>答题端首次设置 6 位数字本机密码（设置前须勾选《家长免责声明》）。日常出现在需要本机授权的入口；孩子不知道密码时可直接退回桌面，不影响正常使用手机其他功能。忘记本机密码走密保问题找回，或联系客服重置。</p>
+<h3>5.5 单机模式（可选）</h3>
+<p>不绑定家长端也可以纯单机使用（机器码认证），在孩子设备本机直接设置规则、答题解锁——适合自用或不想注册账号的家庭。功能与云端模式一致，仅无远程管理与多端同步。</p>
+
+<h2>六、电视答题端</h2>
+<li>遥控器全流程操作：方向键移动、OK 键确认，适配各品牌电视与盒子</li>
+<li>孩子每看一段时间（如 10 分钟），屏幕弹出题目，答对继续看、答错追加一题</li>
+<li>题库按孩子的年级与科目出题，与手机端同一套规则体系</li>
+<li>支持在电视上直接开启孩子模式，也可经家长端远程管理</li>
+
+<h2>七、免费版与专业版</h2>
+<p>免费版永久免费，管控功能（拦截次数、限制应用数量、单次解锁时长、三档难度、安全公益课堂）<b>不设任何上限</b>。免费版与专业版只有三处差异：</p>
+<table>
+<tr><th>能力</th><th>免费版</th><th>专业版</th></tr>
+<tr><td>全量题库（20 万+ 题）</td><td>注册后免费试用 7 天，到期后循环出 10 题</td><td>长期全量使用</td></tr>
+<tr><td>自定义题库（上传孩子的易错题优先练）</td><td>无</td><td>支持</td></tr>
+<tr><td>英语打字闯关</td><td>每本练习本前 5 关</td><td>全关卡</td></tr>
+</table>
+<p>专业版价格：季度 29 元 / 年 99 元 / 3 年 249 元。App 内购买（微信支付），支持 7 天无理由退款；到期自动回退免费版，<b>不自动续费、不偷偷扣钱</b>。会员时长记在家长账号云端时间池——换手机登录同一账号自动继承，孩子设备恢复出厂也不影响。</p>
+
+<h2>八、邀请有礼</h2>
+<p>每邀请 1 位好友安装 App、注册时填你的邀请码并绑定孩子设备：<b>你得 30 天</b>专业版，<b>对方得 30 天</b>。奖励与付费时长同一个池，<b>只累加、不覆盖</b>，每年最多累计 12 个月。</p>
+<li>邀请码在家长端「专业版时间 / 邀请有礼」页查看</li>
+<li>好友注册时填写，或在答题端「专业版时间」页补填</li>
+<li>对方绑定孩子设备后双方时长自动到账</li>
+<div class="tip">💡 注意：邀请码只在注册和补填时用；让孩子设备完成「云端管控绑定」用的绑定码是另一码，别搞混。</div>
+
+<h2>九、隐私与数据安全</h2>
+<li>不保存聊天内容、不录音、不拍照截屏、不记录具体玩了什么</li>
+<li>云端只同步管控必需的数据（成员、规则、绑定关系），全程 HTTPS 加密；答题记录、错题本只存孩子设备本机</li>
+<li>家长手机号经 SHA-256 哈希存储，敏感字段云端加密存储</li>
+<li>不集成第三方统计 SDK，不向未成年人推送任何商业信息</li>
+<li>注册三项告知双端留痕，账号注销后云端数据随同删除</li>
+
+<h2>十、常见问题</h2>
+<p class="q">装在谁的手机上？家长也要装吗？</p>
+<p>推荐两端都装：你的手机装家长端，孩子的手机 / 电视装答题端。两端绑定后，你在自己手机上就能完成全部管理。</p>
+<p class="q">这是监控软件吗？会看到孩子在聊什么吗？</p>
+<p>不是，也不可以。它只关心「玩了多久」「答了几题」，不碰聊天记录、照片、通讯录。</p>
+<p class="q">孩子能卸载吗？改时间有用吗？</p>
+<p>卸不掉——设备管理器权限防卸载，倒计时期间连系统设置都进不去。改时间没用——内置可信时钟防回拨。</p>
+<p class="q">孩子玩着游戏，规则突然改了会立刻生效吗？</p>
+<p>答题端每 15 秒轮询一次云端，半分钟内新规则就会同步生效；断网时用当前规则照常拦截。</p>
+<p class="q">上网课、查资料会被拦吗？</p>
+<p>不会。只拦截你勾选的娱乐应用，没勾的一律放行（学习类 App 不勾就永远不拦）。</p>
+<p class="q">恢复了出厂设置，会员白买了吗？</p>
+<p>不会。会员时长在家长账号云端时间池，孩子设备重装 App 重新绑定即可继续用。</p>
+<p class="q">支持几台设备 / 几个孩子？</p>
+<p>家长端支持添加多个家庭成员，每人规则独立；一台设备绑定一个成员，重新绑定前需先解绑。</p>
+
+<h2>十一、联系客服</h2>
+<p>激活、退款、换机重绑、忘记密码核验等均可联系客服处理：</p>
+<li>App 内「家长端 → 关于」页有企业微信客服二维码，扫码添加（工作日 9:00–21:00）</li>
+<li>官网「关于我们」页（www.dati365.cn/about.html）也有同一二维码</li>
+<li>官网「问题反馈」页可在线提交问题</li>
+
+<div class="foot">答题解锁 answerlock · 广西睿彤露教育咨询有限公司 · 桂ICP备2026032647号-1<br>
+本文档对应 v0.8.30，功能以 App 内实际版本为准。</div>
+
+</div>
+</body>
+</html>
